@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IDChainX - Blockchain Identity Security System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="sidebar-title">IDChainX</h2>
+            <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                <span class="toggle-icon">☰</span>
+            </button>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="#home" class="menu-item active" data-section="home">
+                <span class="menu-icon">🏠</span>
+                <span class="menu-text">Home</span>
+            </a></li>
+            <li><a href="#registration" class="menu-item" data-section="registration">
+                <span class="menu-icon">📝</span>
+                <span class="menu-text">Identity Registration</span>
+            </a></li>
+            <li><a href="#verification" class="menu-item" data-section="verification">
+                <span class="menu-icon">✓</span>
+                <span class="menu-text">Credential Verification</span>
+            </a></li>
+            <li><a href="#suggestions" class="menu-item" data-section="suggestions">
+                <span class="menu-icon">💡</span>
+                <span class="menu-text">Smart Suggestions</span>
+            </a></li>
+            <li><a href="#security" class="menu-item" data-section="security">
+                <span class="menu-icon">🔒</span>
+                <span class="menu-text">Security Features</span>
+            </a></li>
+            <li><a href="#architecture" class="menu-item" data-section="architecture">
+                <span class="menu-icon">🏗️</span>
+                <span class="menu-text">Technical Architecture</span>
+            </a></li>
+            <li><a href="#team" class="menu-item" data-section="team">
+                <span class="menu-icon">👥</span>
+                <span class="menu-text">Team</span>
+            </a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Home Section -->
+        <section id="home" class="section active" data-section="home">
+            <div class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">IDChainX</h1>
+                    <p class="hero-subtitle">Blockchain Identity Security System</p>
+                    <p class="hero-description">
+                        Secure, decentralized digital identity management powered by blockchain technology.
+                        Experience next-generation identity verification with privacy-first design.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn btn--primary btn--lg" onclick="navigateToSection('registration')">Get Started</button>
+                        <button class="btn btn--outline btn--lg" onclick="navigateToSection('team')">Learn More</button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1761602790/pplx_project_search_images/d82bf23088b5eaebae3a6746ac7e3d9d67a21fce.png" alt="Blockchain Identity Illustration">
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="quick-links">
+                <div class="quick-link-card" style="background: var(--color-bg-1);" onclick="navigateToSection('registration')">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">📝</div>
+                    <h3>Identity Registration</h3>
+                    <p>Create your decentralized digital identity</p>
+                </div>
+                <div class="quick-link-card" style="background: var(--color-bg-3);" onclick="navigateToSection('verification')">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">✓</div>
+                    <h3>Credential Verification</h3>
+                    <p>Verify and manage your credentials</p>
+                </div>
+                <div class="quick-link-card" style="background: var(--color-bg-5);" onclick="navigateToSection('suggestions')">
+                    <div class="quick-link-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">💡</div>
+                    <h3>Smart Suggestions</h3>
+                    <p>AI-powered recommendations</p>
+                </div>
+            </div>
+
+            <!-- Features Overview -->
+            <div class="features-overview">
+                <h2 class="section-title">Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">🔐</div>
+                        <h3>Decentralized Identity</h3>
+                        <p>Secure DID registration with user-controlled data</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">🌐</div>
+                        <h3>IPFS Storage</h3>
+                        <p>Decentralized document storage with blockchain anchoring</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">🔒</div>
+                        <h3>Selective Disclosure</h3>
+                        <p>Privacy-first credential sharing</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626);">🤖</div>
+                        <h3>AI-Powered Suggestions</h3>
+                        <p>Context-aware smart recommendations</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">🔑</div>
+                        <h3>Multi-Factor Auth</h3>
+                        <p>Biometric and multi-factor authentication</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">📊</div>
+                        <h3>Audit Logs</h3>
+                        <p>Complete compliance and recovery workflows</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Section -->
+        <section id="registration" class="section" data-section="registration">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">📝</div>
+                <div>
+                    <h1 class="section-title">Identity Registration</h1>
+                    <p class="section-subtitle">Create your decentralized digital identity in a few simple steps</p>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-steps">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Connect Wallet</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Personal Info</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Upload Documents</div>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Review &amp; Submit</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Registration Form Steps -->
+            <div class="registration-form">
+                <!-- Step 1: Wallet Connection -->
+                <div class="form-step active" data-step="1">
+                    <div class="form-card">
+                        <h2>Connect Your Wallet</h2>
+                        <p>Connect your Web3 wallet to create your decentralized identity</p>
+                        <div class="wallet-options">
+                            <button class="wallet-btn" onclick="connectWallet('metamask')">
+                                <span class="wallet-icon">🦊</span>
+                                <span>MetaMask</span>
+                            </button>
+                            <button class="wallet-btn" onclick="connectWallet('walletconnect')">
+                                <span class="wallet-icon">🔗</span>
+                                <span>WalletConnect</span>
+                            </button>
+                            <button class="wallet-btn" onclick="connectWallet('coinbase')">
+                                <span class="wallet-icon">💼</span>
+                                <span>Coinbase Wallet</span>
+                            </button>
+                        </div>
+                        <div class="wallet-status" id="walletStatus" style="display: none;">
+                            <span class="status status--success">✓ Wallet Connected</span>
+                            <p class="wallet-address" id="walletAddress"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Personal Information -->
+                <div class="form-step" data-step="2">
+                    <div class="form-card">
+                        <h2>Personal Information</h2>
+                        <p>Enter your personal details for identity creation</p>
+                        <form id="personalInfoForm">
+                            <div class="form-group">
+                                <label class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" placeholder="your.email@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Date of Birth *</label>
+                                <input type="date" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Country *</label>
+                                <select class="form-control" required>
+                                    <option value="">Select your country</option>
+                                    <option value="india">India</option>
+                                    <option value="usa">United States</option>
+                                    <option value="uk">United Kingdom</option>
+                                    <option value="canada">Canada</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Step 3: Document Upload -->
+                <div class="form-step" data-step="3">
+                    <div class="form-card">
+                        <h2>Upload Documents</h2>
+                        <p>Upload identity documents for verification (stored securely on IPFS)</p>
+                        <div class="upload-area">
+                            <div class="upload-box" id="uploadBox">
+                                <div class="upload-icon">📄</div>
+                                <p class="upload-text">Drag and drop files here or click to browse</p>
+                                <p class="upload-hint">Supported formats: PDF, JPG, PNG (Max 10MB)</p>
+                                <input type="file" id="fileInput" accept=".pdf,.jpg,.jpeg,.png" multiple style="display: none;">
+                            </div>
+                            <div class="uploaded-files" id="uploadedFiles"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Review & Submit -->
+                <div class="form-step" data-step="4">
+                    <div class="form-card">
+                        <h2>Review &amp; Submit</h2>
+                        <p>Review your information before submitting to the blockchain</p>
+                        <div class="review-section">
+                            <div class="review-item">
+                                <span class="review-label">Wallet Address:</span>
+                                <span class="review-value" id="reviewWallet">Not connected</span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Full Name:</span>
+                                <span class="review-value" id="reviewName">-</span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Email:</span>
+                                <span class="review-value" id="reviewEmail">-</span>
+                            </div>
+                            <div class="review-item">
+                                <span class="review-label">Documents:</span>
+                                <span class="review-value" id="reviewDocs">0 files</span>
+                            </div>
+                        </div>
+                        <div class="submission-info">
+                            <div class="info-badge" style="background: var(--color-bg-3);">
+                                <strong>🔒 Privacy Note:</strong> Your documents are encrypted and stored on IPFS. Only the hash is recorded on-chain.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Navigation -->
+                <div class="form-navigation">
+                    <button class="btn btn--secondary" id="prevBtn" onclick="changeStep(-1)" style="display: none;">Previous</button>
+                    <button class="btn btn--primary" id="nextBtn" onclick="changeStep(1)">Next</button>
+                    <button class="btn btn--primary" id="submitBtn" onclick="submitRegistration()" style="display: none;">Submit to Blockchain</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Verification Section -->
+        <section id="verification" class="section" data-section="verification">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">✓</div>
+                <div>
+                    <h1 class="section-title">Credential Verification</h1>
+                    <p class="section-subtitle">View and verify your blockchain-anchored credentials</p>
+                </div>
+            </div>
+
+            <div class="verification-content">
+                <div class="credentials-table">
+                    <div class="table-header">
+                        <h2>Your Credentials</h2>
+                        <button class="btn btn--primary btn--sm" onclick="addNewCredential()">+ Add Credential</button>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="credentials-list">
+                            <thead>
+                                <tr>
+                                    <th>Credential Type</th>
+                                    <th>Issuer</th>
+                                    <th>Issue Date</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="credentialsTableBody">
+                                <tr>
+                                    <td>
+                                        <div class="credential-info">
+                                            <span class="credential-icon">🎓</span>
+                                            <span>Educational Certificate</span>
+                                        </div>
+                                    </td>
+                                    <td>University of Technology</td>
+                                    <td>Jan 15, 2024</td>
+                                    <td><span class="status status--success">Verified</span></td>
+                                    <td>
+                                        <button class="btn-icon" onclick="viewCredential(1)" title="View Details">👁️</button>
+                                        <button class="btn-icon" onclick="verifyCredential(1)" title="Verify on Blockchain">✓</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="credential-info">
+                                            <span class="credential-icon">💼</span>
+                                            <span>Professional License</span>
+                                        </div>
+                                    </td>
+                                    <td>Professional Board</td>
+                                    <td>Mar 22, 2024</td>
+                                    <td><span class="status status--success">Verified</span></td>
+                                    <td>
+                                        <button class="btn-icon" onclick="viewCredential(2)" title="View Details">👁️</button>
+                                        <button class="btn-icon" onclick="verifyCredential(2)" title="Verify on Blockchain">✓</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="credential-info">
+                                            <span class="credential-icon">🏥</span>
+                                            <span>Health Records</span>
+                                        </div>
+                                    </td>
+                                    <td>City Hospital</td>
+                                    <td>Jun 10, 2024</td>
+                                    <td><span class="status status--warning">Pending</span></td>
+                                    <td>
+                                        <button class="btn-icon" onclick="viewCredential(3)" title="View Details">👁️</button>
+                                        <button class="btn-icon" onclick="verifyCredential(3)" title="Verify on Blockchain">✓</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <div class="verification-image">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1761602790/pplx_project_search_images/0faf5276aa67e379fae8408380561589abad1a93.png" alt="Blockchain Verification">
+                </div>
+            </div>
+        </section>
+
+        <!-- Smart Suggestions Section -->
+        <section id="suggestions" class="section" data-section="suggestions">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">💡</div>
+                <div>
+                    <h1 class="section-title">Smart Suggestions</h1>
+                    <p class="section-subtitle">AI-powered recommendations based on your context</p>
+                </div>
+            </div>
+
+            <div class="suggestions-content">
+                <div class="suggestions-list">
+                    <div class="suggestion-card priority-high">
+                        <div class="suggestion-header">
+                            <span class="suggestion-icon">🎓</span>
+                            <span class="badge badge--primary">High Priority</span>
+                        </div>
+                        <h3>Complete Educational Verification</h3>
+                        <p>Your educational credentials are 85% complete. Add transcript verification to unlock additional features.</p>
+                        <div class="suggestion-actions">
+                            <button class="btn btn--sm btn--primary">Complete Now</button>
+                            <button class="btn btn--sm btn--secondary">Learn More</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-card priority-medium">
+                        <div class="suggestion-header">
+                            <span class="suggestion-icon">🔒</span>
+                            <span class="badge badge--warning">Recommended</span>
+                        </div>
+                        <h3>Enable Biometric Authentication</h3>
+                        <p>Enhance your account security by enabling biometric authentication. This adds an extra layer of protection.</p>
+                        <div class="suggestion-actions">
+                            <button class="btn btn--sm btn--primary">Enable Now</button>
+                            <button class="btn btn--sm btn--secondary">Maybe Later</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-card priority-low">
+                        <div class="suggestion-header">
+                            <span class="suggestion-icon">💼</span>
+                            <span class="badge badge--info">Suggested</span>
+                        </div>
+                        <h3>Add Professional Credentials</h3>
+                        <p>Based on your profile, you may benefit from adding professional certifications to your identity.</p>
+                        <div class="suggestion-actions">
+                            <button class="btn btn--sm btn--primary">Add Credentials</button>
+                            <button class="btn btn--sm btn--secondary">Dismiss</button>
+                        </div>
+                    </div>
+
+                    <div class="suggestion-card priority-low">
+                        <div class="suggestion-header">
+                            <span class="suggestion-icon">🌐</span>
+                            <span class="badge badge--success">New Feature</span>
+                        </div>
+                        <h3>Connect with Third-Party Services</h3>
+                        <p>Your verified credentials can now be used with integrated partner services for seamless authentication.</p>
+                        <div class="suggestion-actions">
+                            <button class="btn btn--sm btn--primary">Explore</button>
+                            <button class="btn btn--sm btn--secondary">Not Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Security Features Section -->
+        <section id="security" class="section" data-section="security">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626);">🔒</div>
+                <div>
+                    <h1 class="section-title">Security Features</h1>
+                    <p class="section-subtitle">Enterprise-grade security for your digital identity</p>
+                </div>
+            </div>
+
+            <div class="security-content">
+                <div class="security-grid">
+                    <div class="security-card" style="background: var(--color-bg-1);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">🔐</div>
+                        <h3>End-to-End Encryption</h3>
+                        <p>All your data is encrypted using military-grade AES-256 encryption both in transit and at rest.</p>
+                    </div>
+                    <div class="security-card" style="background: var(--color-bg-3);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #22c55e, #16a34a);">🔑</div>
+                        <h3>Multi-Factor Authentication</h3>
+                        <p>Support for biometric, SMS, email, and authenticator app-based multi-factor authentication.</p>
+                    </div>
+                    <div class="security-card" style="background: var(--color-bg-4);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #ef4444, #dc2626);">🛡️</div>
+                        <h3>Selective Disclosure</h3>
+                        <p>Share only what you want. You control which credentials to disclose to third parties.</p>
+                    </div>
+                    <div class="security-card" style="background: var(--color-bg-5);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">📊</div>
+                        <h3>Audit Logs</h3>
+                        <p>Complete transparency with immutable audit logs of all identity transactions on the blockchain.</p>
+                    </div>
+                    <div class="security-card" style="background: var(--color-bg-2);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #f59e0b, #d97706);">🔄</div>
+                        <h3>Recovery Mechanisms</h3>
+                        <p>Secure key recovery options including social recovery and encrypted backup phrases.</p>
+                    </div>
+                    <div class="security-card" style="background: var(--color-bg-8);">
+                        <div class="security-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">✓</div>
+                        <h3>Smart Contract Verified</h3>
+                        <p>All verifications are performed through audited smart contracts on the blockchain.</p>
+                    </div>
+                </div>
+
+                <div class="security-image-container">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754745030/pplx_project_search_images/f2dbc43e594ace91a29a869a82c6429ecc44253a.png" alt="Digital Identity Security" class="security-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Architecture Section -->
+        <section id="architecture" class="section" data-section="architecture">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">🏗️</div>
+                <div>
+                    <h1 class="section-title">Technical Architecture</h1>
+                    <p class="section-subtitle">Built on cutting-edge blockchain and web technologies</p>
+                </div>
+            </div>
+
+            <div class="architecture-content">
+                <div class="tech-stack">
+                    <h2>Technology Stack</h2>
+                    <div class="tech-grid">
+                        <div class="tech-item" style="background: var(--color-bg-1);">
+                            <div class="tech-icon">⚛️</div>
+                            <h4>React.js</h4>
+                            <p>Frontend Framework</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-8);">
+                            <div class="tech-icon">🎨</div>
+                            <h4>Tailwind CSS</h4>
+                            <p>UI Styling</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-3);">
+                            <div class="tech-icon">🟢</div>
+                            <h4>Node.js</h4>
+                            <p>Backend Runtime</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-5);">
+                            <div class="tech-icon">⛓️</div>
+                            <h4>Solidity</h4>
+                            <p>Smart Contracts</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-7);">
+                            <div class="tech-icon">🌐</div>
+                            <h4>Web3.js</h4>
+                            <p>Blockchain Integration</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-2);">
+                            <div class="tech-icon">📦</div>
+                            <h4>IPFS</h4>
+                            <p>Decentralized Storage</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-4);">
+                            <div class="tech-icon">🔗</div>
+                            <h4>HyperLedger</h4>
+                            <p>DID Module</p>
+                        </div>
+                        <div class="tech-item" style="background: var(--color-bg-6);">
+                            <div class="tech-icon">🐳</div>
+                            <h4>Docker</h4>
+                            <p>Containerization</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="architecture-diagram">
+                    <h2>System Architecture</h2>
+                    <div class="diagram-container">
+                        <div class="architecture-layer">
+                            <div class="layer-title" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">Presentation Layer</div>
+                            <div class="layer-components">
+                                <span class="component-badge">React UI</span>
+                                <span class="component-badge">Web3 Interface</span>
+                                <span class="component-badge">Mobile App</span>
+                            </div>
+                        </div>
+                        <div class="architecture-arrow">↓</div>
+                        <div class="architecture-layer">
+                            <div class="layer-title" style="background: linear-gradient(135deg, #22c55e, #16a34a);">Application Layer</div>
+                            <div class="layer-components">
+                                <span class="component-badge">Registration Module</span>
+                                <span class="component-badge">Verification Module</span>
+                                <span class="component-badge">Suggestion Module</span>
+                            </div>
+                        </div>
+                        <div class="architecture-arrow">↓</div>
+                        <div class="architecture-layer">
+                            <div class="layer-title" style="background: linear-gradient(135deg, #f59e0b, #d97706);">Business Logic Layer</div>
+                            <div class="layer-components">
+                                <span class="component-badge">Identity Manager</span>
+                                <span class="component-badge">Credential Handler</span>
+                                <span class="component-badge">AI Engine</span>
+                            </div>
+                        </div>
+                        <div class="architecture-arrow">↓</div>
+                        <div class="architecture-layer">
+                            <div class="layer-title" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">Data Layer</div>
+                            <div class="layer-components">
+                                <span class="component-badge">Blockchain</span>
+                                <span class="component-badge">IPFS</span>
+                                <span class="component-badge">Database</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-preview">
+                    <h2>Dashboard Interface</h2>
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755926802/pplx_project_search_images/3c01edbe25da87dd48cf1cb0d057278bff1747b9.png" alt="Dashboard Preview" class="dashboard-image">
+                </div>
+            </div>
+        </section>
+
+        <!-- Team Section -->
+        <section id="team" class="section" data-section="team">
+            <div class="section-header">
+                <div class="section-icon" style="background: linear-gradient(135deg, #ec4899, #db2777);">👥</div>
+                <div>
+                    <h1 class="section-title">Our Team</h1>
+                    <p class="section-subtitle">Meet the minds behind IDChainX</p>
+                </div>
+            </div>
+
+            <div class="team-content">
+                <div class="team-grid">
+                    <div class="team-card" style="background: var(--color-bg-1);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #3b82f6, #2563eb);">UG</div>
+                        <h3>Utkarsha Ghosh</h3>
+                        <p class="team-role">Project Lead</p>
+                        <p class="team-bio">Leading the development of decentralized identity solutions with expertise in blockchain architecture.</p>
+                    </div>
+
+                    <div class="team-card" style="background: var(--color-bg-3);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #22c55e, #16a34a);">KR</div>
+                        <h3>Koushor Roy Choudhury</h3>
+                        <p class="team-role">Developer</p>
+                        <p class="team-bio">Specializes in smart contract development and blockchain integration.</p>
+                    </div>
+
+                    <div class="team-card" style="background: var(--color-bg-5);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #9333ea, #7c3aed);">SS</div>
+                        <h3>Sounak Sen</h3>
+                        <p class="team-role">Developer</p>
+                        <p class="team-bio">Frontend specialist focusing on user experience and interface design.</p>
+                    </div>
+
+                    <div class="team-card" style="background: var(--color-bg-2);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #f59e0b, #d97706);">SP</div>
+                        <h3>Sudip Paul</h3>
+                        <p class="team-role">Developer</p>
+                        <p class="team-bio">Backend engineer working on scalable infrastructure and API development.</p>
+                    </div>
+
+                    <div class="team-card" style="background: var(--color-bg-4);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #ef4444, #dc2626);">SS</div>
+                        <h3>Prof. Subhabrata Sengupta</h3>
+                        <p class="team-role">Project Guide</p>
+                        <p class="team-bio">Academic advisor providing guidance on system architecture and security.</p>
+                    </div>
+
+                    <div class="team-card" style="background: var(--color-bg-8);">
+                        <div class="team-avatar" style="background: linear-gradient(135deg, #06b6d4, #0891b2);">RD</div>
+                        <h3>Prof. Rupayan Das</h3>
+                        <p class="team-role">Project Guide</p>
+                        <p class="team-bio">Mentor focusing on blockchain technology and distributed systems.</p>
+                    </div>
+                </div>
+
+                <div class="about-project">
+                    <h2>About the Project</h2>
+                    <div class="about-content">
+                        <div class="about-text">
+                            <p>
+                                IDChainX is a comprehensive blockchain-based identity security system designed to revolutionize 
+                                digital identity management. Built with cutting-edge technologies including React, Node.js, 
+                                Solidity, and IPFS, our platform provides secure, decentralized, and user-controlled identity 
+                                verification.
+                            </p>
+                            <p>
+                                The system features AI-powered smart suggestions, multi-factor authentication, selective 
+                                disclosure for privacy, and seamless integration capabilities. Our modular architecture ensures 
+                                scalability and easy adoption across various industries.
+                            </p>
+                            <div class="project-links">
+                                <a href="https://github.com/Koushor2004/Project3" target="_blank" class="btn btn--primary">View on GitHub</a>
+                                <button class="btn btn--secondary" onclick="navigateToSection('home')">Learn More</button>
+                            </div>
+                        </div>
+                        <div class="about-image">
+                            <img src="https://pplx-res.cloudinary.com/image/upload/v1757240575/pplx_project_search_images/8c0639a0e980e961e34aea2f15f66d6fbc503cae.png" alt="Blockchain Identity">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Credential Details -->
+    <div id="credentialModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Credential Details</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Content will be dynamically inserted -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
